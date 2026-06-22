@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raza Hussain — Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Serif+Display&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="nav__logo" href="#home">RH.</a>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#skills">Skills</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Frontend Developer</p>
+          <h1 class="hero__headline">I build the part of the web the world actually sees.</h1>
+          <p class="hero__sub">Crafting pixel-perfect, accessible, and semantically clean interfaces — from the first
+            tag to the final audit.</p>
+          <div class="hero__cta-group">
+            <a class="btn btn--primary" href="#projects">View Projects</a>
+            <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero__image-wrap">
+          <img class="hero__image" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=720&q=80"
+            alt="Developer working at a dual-monitor desk with code on screen" width="720" height="540" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__image-wrap">
+          <img class="about__image" src="https://img.freepik.com/premium-photo/whatsapp-profile-picture-guy_943281-57945.jpg"
+            alt="Portrait of Alex Rivera, frontend developer" width="480" height="480" />
+        </div>
+        <div class="about__content">
+          <p class="section__eyebrow">About Me</p>
+          <h2 class="section__heading">Structure before style. Meaning before decoration.</h2>
+          <p class="about__body">I'm a frontend developer obsessed with the craft underneath the surface — semantic
+            HTML, accessible markup, and CSS architecture that scales. I believe code should communicate as clearly to
+            machines as it does to humans.</p>
+          <p class="about__body">Currently enrolled in the DecodeLabs Batch 2026 Industrial Training program, working
+            through the full visual architecture track from static foundations to dynamic applications.</p>
+          <ul class="about__tags">
+            <li class="tag">HTML5</li>
+            <li class="tag">CSS3</li>
+            <li class="tag">Accessibility</li>
+            <li class="tag">W3C Standards</li>
+            <li class="tag">Responsive Design</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section section--alt" id="skills">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Core Competencies</p>
+          <h2 class="section__heading">The engineering toolkit</h2>
+        </header>
+        <div class="skills__grid">
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">⬡</div>
+            <h3 class="skill-card__title">Semantic HTML</h3>
+            <p class="skill-card__body">Proper use of landmark elements — <code>&lt;header&gt;</code>,
+              <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code> — so browsers and
+              screen readers understand structure, not just style.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">◈</div>
+            <h3 class="skill-card__title">CSS Architecture</h3>
+            <p class="skill-card__body">External stylesheets, DRY principles, and BEM methodology. No inline styles. One
+              source of truth for every design token from color to spacing.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">⊞</div>
+            <h3 class="skill-card__title">Layout Systems</h3>
+            <p class="skill-card__body">CSS Grid for two-dimensional page structure; Flexbox for one-dimensional
+              component alignment. Right tool, right job — every time.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">◎</div>
+            <h3 class="skill-card__title">Accessibility (A11Y)</h3>
+            <p class="skill-card__body">Alt text on every image, ARIA labels where needed, 4.5:1 contrast ratios, and
+              keyboard-navigable focus states. The web must be perceivable by all users.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">⚙</div>
+            <h3 class="skill-card__title">Performance</h3>
+            <p class="skill-card__body">Explicit image dimensions to prevent CLS, AVIF/WebP formats, and a Lighthouse
+              audit mindset baked in from the first line of code written.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card__icon" aria-hidden="true">✦</div>
+            <h3 class="skill-card__title">Information Architecture</h3>
+            <p class="skill-card__body">Sitemap first, code second. A logical heading hierarchy (<code>h1</code> →
+              <code>h2</code> → <code>h3</code>, no skips) with content organized for findability.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Portfolio</p>
+          <h2 class="section__heading">Projects that passed the quality gate</h2>
+        </header>
+        <div class="projects__grid">
+
+          <article class="project-card">
+            <img class="project-card__image"
+              src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=640&q=80"
+              alt="Code editor showing HTML and CSS source code on a dark screen" width="640" height="400" />
+            <div class="project-card__body">
+              <span class="project-card__badge">Project 1</span>
+              <h3 class="project-card__title">Static Webpage Design</h3>
+              <p class="project-card__desc">A semantic, accessible, and W3C-validated static webpage built with pure
+                HTML and an external CSS file. This very page — the foundation of the DecodeLabs track.</p>
+              <div class="project-card__tags">
+                <span class="tag tag--sm">HTML5</span>
+                <span class="tag tag--sm">CSS3</span>
+                <span class="tag tag--sm">Grid</span>
+                <span class="tag tag--sm">Flexbox</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img class="project-card__image" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=640&q=80"
+              alt="Responsive web design shown across laptop, tablet and mobile screens" width="640" height="400" />
+            <div class="project-card__body">
+              <span class="project-card__badge">Coming Soon</span>
+              <h3 class="project-card__title">Responsive Layout Challenge</h3>
+              <p class="project-card__desc">A multi-breakpoint layout built mobile-first, combining CSS Grid and Flexbox
+                to adapt cleanly across screen sizes without a single media-query hack.</p>
+              <div class="project-card__tags">
+                <span class="tag tag--sm">Responsive</span>
+                <span class="tag tag--sm">Mobile-First</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img class="project-card__image"
+              src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?w=640&q=80"
+              alt="Abstract interface design with colorful UI components on a dark background" width="640"
+              height="400" />
+            <div class="project-card__body">
+              <span class="project-card__badge">Coming Soon</span>
+              <h3 class="project-card__title">Component Library</h3>
+              <p class="project-card__desc">A reusable set of BEM-structured UI components — buttons, cards, forms, and
+                navigation — built to a single design system token file.</p>
+              <div class="project-card__tags">
+                <span class="tag tag--sm">BEM</span>
+                <span class="tag tag--sm">Design Systems</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section section--alt" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__content">
+          <p class="section__eyebrow">Get in Touch</p>
+          <h2 class="section__heading">Let's build something worth shipping.</h2>
+          <p class="contact__body">Looking to collaborate, review code, or discuss the architecture of great web
+            experiences? Reach out — I respond to every message.</p>
+          <address class="contact__details">
+            <p><strong>Email:</strong> <a class="contact__link" href="mailto:razahussain@example.com">razahussain@example.com</a></p>
+            <p><strong>LinkedIn:</strong> <a class="contact__link" href="https://linkedin.com" target="_blank"
+                rel="noopener noreferrer">linkedin.com</a></p>
+            <p><strong>GitHub:</strong> <a class="contact__link" href="https://github.com" target="_blank"
+                rel="noopener noreferrer">github.com</a></p>
+          </address>
+        </div>
+        <div class="contact__visual" aria-hidden="true">
+          <div class="contact__code-block">
+            <p class="code-line"><span class="code-tag">&lt;footer&gt;</span></p>
+            <p class="code-line code-indent"><span class="code-tag">&lt;address&gt;</span></p>
+            <p class="code-line code-indent2"><span class="code-attr">email:</span> <span
+                class="code-val">razahussain@example.com</span></p>
+            <p class="code-line code-indent"><span class="code-tag">&lt;/address&gt;</span></p>
+            <p class="code-line"><span class="code-tag">&lt;/footer&gt;</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">© 2026 Raza Hussain — Built for DecodeLabs Batch 2026</p>
+      <p class="site-footer__note">Semantic HTML · External CSS · W3C Valid · Lighthouse Ready</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
